@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <title>Lector</title>
+    <meta name="description" content="درس اپتیک دانشگاه فرهنگیان به‌صورت تعاملی: جلسات، مسئله‌های حل‌شده، فرمول‌ها و شبیه‌سازی‌های بصری. آفلاین و رایگان." />
+    <meta name="robots" content="index, follow" />
+    <meta name="app-version" content="1.0.1" />
+    <meta name="app-build" content="e28b577" />
+    <meta name="keywords" content="اپتیک, فیزیک, درس اپتیک, فرهنگیان, شبیه‌سازی, مسئله حل‌شده" />
+    <meta name="author" content="Lector" />
+    <link rel="canonical" href="https://physlvr.github.io/lector-site/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lector" />
+    <meta property="og:title" content="Lector — پوستهٔ تعاملی درسنامه" />
+    <meta property="og:description" content="جلسات، مسئله‌های حل‌شده و شبیه‌سازی‌های بصری درس اپتیک." />
+    <meta property="og:url" content="https://physlvr.github.io/lector-site/" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Course",
+        "name": "Lector",
+        "description": "درس تعاملی اپتیک با جلسات، مسئله‌های حل‌شده و شبیه‌سازی‌های بصری",
+        "inLanguage": "fa",
+        "isAccessibleForFree": true,
+        "url": "https://physlvr.github.io/lector-site/"
+      }
+    </script>
+    <link rel="manifest" href="./manifest.json" />
+    <meta name="theme-color" content="#070b16" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f3f5fb" media="(prefers-color-scheme: light)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Lector" />
+    <style>
+      html { background-color: #05070f; }
+      @media (prefers-color-scheme: light) {
+        html { background-color: #f4f6fb; }
+      }
+    </style>
+    <script>
+      (function () {
+        var dark = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+        var mode = dark ? "dark" : "light";
+        try {
+          var ap = JSON.parse(localStorage.getItem("lector:activePack") || "null");
+          var v =
+            (ap && localStorage.getItem(ap.ns + "Pref_theme")) ||
+            (ap && ap.defaultTheme) ||
+            "system";
+          if (v === "system") mode = dark ? "dark" : "light";
+          else mode = v === "dark" ? "dark" : "light";
+        } catch (e) {}
+        document.documentElement.setAttribute("data-theme", mode);
+        document.documentElement.style.colorScheme = mode;
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/app-BV1HgzHl.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/katex-CtPVuMsy.js">
+    <link rel="stylesheet" crossorigin href="./assets/katex-D08AOLhq.css">
+    <link rel="stylesheet" crossorigin href="./assets/app-CyxStUn5.css">
+  </head>
+
+  <body data-ui="app">
+    <noscript>
+      <main lang="fa" dir="rtl" style="max-width:640px;margin:48px auto;padding:0 20px;font-family:Tahoma,sans-serif;line-height:1.9">
+        <h1>Lector: پوستهٔ تعاملی درسنامه</h1>
+        <p>این برنامه برای اجرا به جاوااسکریپت نیاز دارد. با فعال‌کردن جاوااسکریپت، جلسات درس، مسئله‌های حل‌شده، فرمول‌ها و شبیه‌سازی‌های بصری در دسترس قرار می‌گیرند.</p>
+      </main>
+    </noscript>
+    <div class="app-sheet">
+      <header class="top">
+        <div class="sk-top" aria-hidden="true">
+          <div class="sk-top-start">
+            <i class="sk-bone sk-top-menu"></i>
+            <i class="sk-bone sk-bone--accent" style="width:34px;height:34px;border-radius:10px"></i>
+          </div>
+          <div class="sk-top-actions">
+            <i class="sk-bone sk-top-search-btn"></i>
+            <i class="sk-bone sk-top-search"></i>
+            <i class="sk-bone sk-top-ico"></i>
+            <i class="sk-bone sk-top-ico"></i>
+            <i class="sk-bone sk-top-ico"></i>
+            <i class="sk-bone sk-top-av"></i>
+          </div>
+        </div>
+      </header>
+      <div class="shell">
+        <aside id="sidebar">
+          <div class="sk-sb" aria-hidden="true">
+            <div class="sk-sb-brand">
+              <i class="sk-bone sk-bone--accent" style="width:34px;height:34px;border-radius:10px"></i>
+              <i class="sk-bone" style="width:76px;height:14px"></i>
+            </div>
+            <div class="sk-sb-sec"><i class="sk-bone" style="width:44px;height:9px"></i></div>
+            <div class="sk-sb-list">
+              <div class="sk-sb-item sk-sb-item--on"><i class="sk-bone sk-bone--accent" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:56%;height:12px"></i></div>
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:68%;height:12px"></i></div>
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:52%;height:12px"></i></div>
+            </div>
+            <div class="sk-sb-sec"><i class="sk-bone" style="width:58px;height:9px"></i></div>
+            <div class="sk-sb-list">
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:62%;height:12px"></i></div>
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:74%;height:12px"></i></div>
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:48%;height:12px"></i></div>
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:66%;height:12px"></i></div>
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:72%;height:12px"></i></div>
+              <div class="sk-sb-item"><i class="sk-bone" style="width:18px;height:18px;border-radius:6px"></i><i class="sk-bone" style="width:54%;height:12px"></i></div>
+            </div>
+            <div class="sk-sb-foot">
+              <div class="sk-sb-foot-prog">
+                <i class="sk-bone sk-bone--circle sk-bone--accent" style="width:34px;height:34px"></i>
+                <i class="sk-bone" style="width:88px;height:12px"></i>
+              </div>
+              <i class="sk-bone" style="width:100%;height:34px;border-radius:10px"></i>
+            </div>
+          </div>
+        </aside>
+        <main id="main">
+          <div class="sk-boot" aria-hidden="true">
+            <section class="sk-hm-hero">
+              <div class="sk-hm-main">
+                <i class="sk-bone sk-bone--accent" style="width:128px;height:11px"></i>
+                <i class="sk-bone" style="width:56%;height:24px;border-radius:8px"></i>
+                <i class="sk-bone" style="width:70%;height:12px"></i>
+                <i class="sk-bone sk-bone--accent" style="width:140px;height:38px;border-radius:12px;margin-top:6px"></i>
+              </div>
+              <aside class="sk-hm-side">
+                <i class="sk-bone" style="width:72px;height:30px;border-radius:10px"></i>
+                <i class="sk-bone sk-bone--accent" style="width:100%;height:7px"></i>
+                <i class="sk-bone" style="width:82%;height:11px"></i>
+                <i class="sk-bone" style="width:68%;height:11px"></i>
+              </aside>
+              <div class="sk-hm-timer">
+                <i class="sk-bone" style="width:104px;height:13px"></i>
+                <i class="sk-bone" style="width:84px;height:28px;border-radius:10px"></i>
+              </div>
+            </section>
+            <section class="sk-hm-row">
+              <article class="sk-hm-card">
+                <div class="sk-hm-card-h"><i class="sk-bone" style="width:74px;height:13px"></i><i class="sk-bone" style="width:40px;height:12px"></i></div>
+                <i class="sk-bone" style="width:62%;height:16px"></i>
+                <i class="sk-bone sk-bone--box" style="width:100%;height:78px"></i>
+              </article>
+              <article class="sk-hm-card">
+                <div class="sk-hm-card-h"><i class="sk-bone" style="width:88px;height:13px"></i><i class="sk-bone" style="width:32px;height:12px"></i></div>
+                <i class="sk-bone sk-bone--box" style="width:100%;height:102px"></i>
+              </article>
+            </section>
+            <section class="sk-hm-row">
+              <article class="sk-hm-card">
+                <div class="sk-hm-card-h"><i class="sk-bone" style="width:82px;height:13px"></i><i class="sk-bone" style="width:36px;height:12px"></i></div>
+                <i class="sk-bone sk-bone--box" style="width:100%;height:36px;border-radius:11px"></i>
+                <i class="sk-bone" style="width:78%;height:12px"></i>
+                <i class="sk-bone" style="width:64%;height:12px"></i>
+              </article>
+              <article class="sk-hm-card">
+                <div class="sk-hm-card-h"><i class="sk-bone" style="width:94px;height:13px"></i><i class="sk-bone" style="width:34px;height:12px"></i></div>
+                <i class="sk-bone" style="width:88%;height:14px"></i>
+                <i class="sk-bone" style="width:76%;height:14px"></i>
+                <i class="sk-bone" style="width:82%;height:14px"></i>
+              </article>
+            </section>
+            <div class="sk-hm-links">
+              <div class="sk-hm-link"><i class="sk-bone" style="width:66%;height:13px"></i><i class="sk-bone" style="width:48%;height:10px"></i></div>
+              <div class="sk-hm-link"><i class="sk-bone" style="width:54%;height:13px"></i><i class="sk-bone" style="width:62%;height:10px"></i></div>
+              <div class="sk-hm-link"><i class="sk-bone" style="width:58%;height:13px"></i><i class="sk-bone" style="width:46%;height:10px"></i></div>
+              <div class="sk-hm-link"><i class="sk-bone" style="width:62%;height:13px"></i><i class="sk-bone" style="width:54%;height:10px"></i></div>
+            </div>
+          </div>
+        </main>
+        <script>
+          (function () {
+            var h = String(location.hash || "").toLowerCase();
+            if (!h || h === "#/" || h === "#/home") return;
+            var m = document.getElementById("main");
+            if (!m) return;
+            var s = "";
+            if (/^#\/(library|shop)/.test(h)) {
+              s = '<div class="sk-boot" aria-hidden="true"><div class="sk-lib-hero"><i class="sk-bone sk-bone--accent" style="width:92px;height:12px"></i><i class="sk-bone" style="width:36%;height:24px;border-radius:8px"></i><i class="sk-bone sk-bone--box" style="width:100%;height:40px;border-radius:12px"></i></div><div class="sk-lib-grid">' +
+                '<div class="sk-lib-item"><i class="sk-bone sk-bone--box" style="width:88px;height:88px;border-radius:16px"></i><div class="sk-lib-body"><i class="sk-bone" style="width:58%;height:16px"></i><i class="sk-bone" style="width:84%;height:11px"></i><i class="sk-bone sk-bone--accent" style="width:100%;height:6px;margin-top:4px"></i></div></div>'.repeat(4) +
+                '</div></div>';
+            } else if (/^#\/(problems)/.test(h)) {
+              var pc = '<div class="sk-prob-card"><div class="sk-prob-head"><i class="sk-bone sk-bone--accent" style="width:68px;height:22px;border-radius:8px"></i><i class="sk-bone" style="width:52%;height:16px"></i><div class="sk-prob-actions"><i class="sk-bone" style="width:30px;height:30px;border-radius:10px"></i><i class="sk-bone" style="width:30px;height:30px;border-radius:10px"></i></div></div><i class="sk-bone" style="width:92%;height:12px"></i><i class="sk-bone" style="width:76%;height:12px"></i><i class="sk-bone sk-bone--box sk-prob-formula"></i></div>';
+              s = '<div class="sk-boot" aria-hidden="true"><div class="sk-split"><div class="sk-split-main"><div class="sk-hero-box"><i class="sk-bone sk-bone--accent" style="width:84px;height:12px"></i><i class="sk-bone" style="width:42%;height:24px;border-radius:8px"></i><i class="sk-bone" style="width:64%;height:12px"></i></div>' + pc + pc + '</div><aside class="sk-split-side"><div class="sk-side-card" style="align-items:center"><i class="sk-bone sk-bone--circle" style="width:108px;height:108px"></i><i class="sk-bone" style="width:60%;height:13px"></i></div><div class="sk-side-card"><i class="sk-bone" style="width:52%;height:13px"></i><i class="sk-bone" style="width:88%;height:12px"></i><i class="sk-bone" style="width:76%;height:12px"></i></div></aside></div></div>';
+            } else if (/^#\/lab/.test(h)) {
+              s = '<div class="sk-boot" aria-hidden="true"><div class="sk-split"><div class="sk-split-main"><div class="sk-hero-box"><i class="sk-bone sk-bone--accent" style="width:92px;height:12px"></i><i class="sk-bone" style="width:46%;height:24px;border-radius:8px"></i></div><div class="sk-side-card"><div class="sk-widget"><i class="sk-bone sk-bone--box sk-wstage"></i><div class="sk-wctls"><div class="sk-wctl-row"><i class="sk-bone" style="width:45%;height:11px"></i><i class="sk-bone" style="width:100%;height:8px"></i></div><div class="sk-wctl-row"><i class="sk-bone" style="width:52%;height:11px"></i><i class="sk-bone" style="width:100%;height:8px"></i></div></div></div></div></div><aside class="sk-split-side"><div class="sk-side-card"><i class="sk-bone" style="width:56%;height:13px"></i><i class="sk-bone" style="width:86%;height:12px"></i><i class="sk-bone" style="width:74%;height:12px"></i></div></aside></div></div>';
+            } else if (/^#\/(p\/[^/]+\/s\/|s\/)/.test(h)) {
+              s = '<div class="sk-boot" aria-hidden="true"><div class="sk-vw-bar"><div style="display:flex;align-items:center;gap:10px"><i class="sk-bone" style="width:32px;height:32px;border-radius:10px"></i><i class="sk-bone" style="width:148px;height:15px"></i></div><i class="sk-bone sk-bone--accent" style="width:110px;height:30px;border-radius:10px"></i></div><div class="sk-split"><div class="sk-split-main"><div class="sk-reader-box"><i class="sk-bone" style="width:58%;height:22px;border-radius:8px"></i><i class="sk-bone" style="width:94%;height:12px"></i><i class="sk-bone" style="width:88%;height:12px"></i><i class="sk-bone" style="width:76%;height:12px"></i><i class="sk-bone sk-bone--box" style="width:70%;height:56px;align-self:center;margin-block:6px"></i><i class="sk-bone" style="width:90%;height:12px"></i></div></div><aside class="sk-split-side"><div class="sk-side-card"><i class="sk-bone" style="width:54%;height:13px"></i><i class="sk-bone" style="width:86%;height:11px"></i><i class="sk-bone" style="width:72%;height:11px"></i></div></aside></div></div>';
+            } else if (/^#\/(review|exam)/.test(h)) {
+              s = '<div class="sk-boot" aria-hidden="true"><div class="sk-stage-card"><div style="display:flex;justify-content:space-between;align-items:center"><i class="sk-bone sk-bone--accent" style="width:90px;height:12px"></i><i class="sk-bone" style="width:56px;height:12px"></i></div><i class="sk-bone" style="width:64%;height:22px;border-radius:8px;margin-top:12px"></i><i class="sk-bone" style="width:88%;height:13px"></i><i class="sk-bone" style="width:74%;height:13px"></i><i class="sk-bone sk-bone--box" style="width:100%;height:96px;margin-top:10px"></i></div></div>';
+            } else if (/^#\/(progress|plan|refs|glossary)/.test(h)) {
+              s = '<div class="sk-boot" aria-hidden="true"><div class="sk-hero-box"><i class="sk-bone sk-bone--accent" style="width:90px;height:12px"></i><i class="sk-bone" style="width:40%;height:24px;border-radius:8px"></i></div><div class="sk-kpis">' +
+                '<div class="sk-kpi"><i class="sk-bone" style="width:44%;height:24px;border-radius:8px"></i><i class="sk-bone" style="width:68%;height:11px"></i></div>'.repeat(4) +
+                '</div><div class="sk-cols-2"><div class="sk-hm-card"><i class="sk-bone" style="width:48%;height:14px"></i><i class="sk-bone sk-bone--box" style="width:100%;height:110px"></i></div><div class="sk-hm-card"><i class="sk-bone" style="width:44%;height:14px"></i><i class="sk-bone sk-bone--box" style="width:100%;height:110px"></i></div></div></div>';
+            }
+            if (s) m.innerHTML = s;
+          })();
+        </script>
+      </div>
+      <footer id="app-footer"></footer>
+    </div>
+    <input type="file" id="importFile" accept="application/json,.json" hidden />
+
+    <div id="gtip" class="gtip" role="tooltip" hidden></div>
+
+    <div id="toastUndo" class="toast-undo" role="status" aria-live="polite" hidden>
+      <button class="undo-btn" id="toastUndoBtn" type="button" aria-label="بازگردانی">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <polyline points="9 14 4 9 9 4" />
+          <path d="M20 20v-7a4 4 0 0 0-4-4H4" />
+        </svg>
+      </button>
+      <span class="undo-txt" id="toastUndoTxt"></span>
+      <span class="undo-progress" aria-hidden="true"></span>
+    </div>
+
+    <div
+      class="modal-back"
+      id="dialogBack"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="dialogTitle"
+      hidden
+    >
+      <div class="modal dialog-modal" id="dialogModal">
+        <div class="dialog-accent" aria-hidden="true"></div>
+        <div class="dialog-body">
+          <div class="dialog-head">
+            <span class="dialog-ic" id="dialogIcon" aria-hidden="true"></span>
+            <span class="dialog-title" id="dialogTitle">تأیید</span>
+          </div>
+          <div class="dialog-msg" id="dialogMsg"></div>
+          <div id="dialogFieldWrap" style="display: none">
+            <label id="dialogFieldLabel">مقدار</label>
+            <input class="inp" id="dialogField" autocomplete="off" />
+          </div>
+          <div class="foot dialog-foot">
+            <button class="btn ghost" id="dialogCancel" type="button">انصراف</button>
+            <button class="btn g" id="dialogOk" type="button">تأیید</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
