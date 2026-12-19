@@ -1,0 +1,36 @@
+<svg class="prob-svg" viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="نمودار چرخه مستطیلی فشار-حجم" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" font-family="var(--font-sans, sans-serif)" font-size="13"><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="currentColor"/>
+  </marker>
+  <marker id="arr-ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-cyan, #22d3ee)"/>
+  </marker>
+  <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-rose, #f87171)"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="var(--color-cyan, #22d3ee)" stroke-width="1.5" stroke-opacity="0.45"/>
+  </pattern>
+</defs>
+      <line x1="62" y1="22" x2="62" y2="196" stroke-width="1.8" marker-start="url(#arr)"/>
+      <line x1="56" y1="190" x2="336" y2="190" stroke-width="1.8" marker-end="url(#arr)"/>
+      <text x="40" y="28" fill="currentColor" stroke="none" font-size="13" font-weight="700">P</text>
+      <text x="328" y="208" fill="currentColor" stroke="none" font-size="13" font-weight="700">V</text>
+      <line x1="140" y1="138" x2="140" y2="190" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="265" y1="138" x2="265" y2="190" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="62" y1="138" x2="140" y2="138" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-width="1.2"/>
+      <line x1="62" y1="62" x2="140" y2="62" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="34" y="66" fill="currentColor" stroke="none" font-size="12">2P₀</text>
+      <text x="38" y="142" fill="currentColor" stroke="none" font-size="12">P₀</text>
+      <text x="132" y="209" fill="currentColor" stroke="none" font-size="12">V₀</text>
+      <text x="255" y="209" fill="currentColor" stroke="none" font-size="12">2V₀</text>
+      <rect x="140" y="62" width="125" height="76" fill="var(--color-cyan, #22d3ee)" fill-opacity="0.1" stroke="none"/>
+      <line x1="140" y1="138" x2="140" y2="68" stroke="var(--color-cyan, #22d3ee)" stroke-width="2.4" marker-end="url(#arr-ac)"/>
+      <line x1="140" y1="62" x2="259" y2="62" stroke="var(--color-cyan, #22d3ee)" stroke-width="2.4" marker-end="url(#arr-ac)"/>
+      <line x1="265" y1="62" x2="265" y2="132" stroke="var(--color-cyan, #22d3ee)" stroke-width="2.4" marker-end="url(#arr-ac)"/>
+      <line x1="265" y1="138" x2="146" y2="138" stroke="var(--color-cyan, #22d3ee)" stroke-width="2.4" marker-end="url(#arr-ac)"/>
+      <text x="125" y="142" fill="currentColor" stroke="none" font-size="12" font-weight="700">a</text>
+      <text x="125" y="58" fill="currentColor" stroke="none" font-size="12" font-weight="700">b</text>
+      <text x="271" y="58" fill="currentColor" stroke="none" font-size="12" font-weight="700">c</text>
+      <text x="271" y="142" fill="currentColor" stroke="none" font-size="12" font-weight="700">d</text>
+    </svg>
