@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lector">
+  <style>
+    .bg { fill: #0a0f1c; }
+    .mark { fill: #f3f5fb; }
+    .accent { fill: #e09f3e; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #f3f5fb; }
+      .mark { fill: #0d1526; }
+      .accent { fill: #c47e18; }
+    }
+  </style>
+  <rect class="bg" width="64" height="64" rx="14"/>
+  <!-- Architectural L monogram: vertical spine + mitered base -->
+  <polygon class="mark" points="19,14 29,14 29,40 19,50"/>
+  <polygon class="mark" points="21.5,50 31.5,40 46,40 46,50"/>
+  <!-- Restrained optical index mark -->
+  <rect class="accent" x="35" y="14" width="11" height="11" rx="2"/>
+</svg>
