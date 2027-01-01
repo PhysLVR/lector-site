@@ -1,0 +1,24 @@
+<svg class="prob-svg" viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="گوه قابل لغزش با ارتفاع H و جسم m" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" font-family="var(--font-sans, sans-serif)" font-size="13"><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="currentColor"/>
+  </marker>
+  <marker id="arr-ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-cyan, #22d3ee)"/>
+  </marker>
+  <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-rose, #f87171)"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="var(--color-cyan, #22d3ee)" stroke-width="1.5" stroke-opacity="0.45"/>
+  </pattern>
+</defs>
+      <line x1="24" y1="168" x2="356" y2="168" stroke-width="2.2"/>
+      <path d="M 150 168 Q 210 164 252 68 L 315 68 L 315 168 Z" fill="var(--color-cyan, #22d3ee)" fill-opacity="0.14" stroke="var(--color-cyan, #22d3ee)" stroke-width="2.2"/>
+      <text x="262" y="138" fill="currentColor" stroke="none" font-size="14" font-weight="700">M</text>
+      <rect x="64" y="144" width="28" height="24" rx="4" fill="var(--color-amber, #fbbf24)" fill-opacity="0.22" stroke="var(--color-amber, #fbbf24)" stroke-width="2"/>
+      <text x="72" y="160" fill="currentColor" stroke="none" font-size="12" font-weight="700">m</text>
+      <line x1="98" y1="156" x2="138" y2="156" stroke="var(--color-rose, #f87171)" stroke-width="2.2" marker-end="url(#arr-rose)"/>
+      <text x="112" y="146" fill="var(--color-rose, #f87171)" stroke="none" font-size="13" font-weight="700">v</text>
+      <line x1="334" y1="68" x2="334" y2="168" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+      <text x="342" y="122" fill="currentColor" stroke="none" font-size="13" font-weight="700">H</text>
+    </svg>

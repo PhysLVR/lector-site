@@ -1,0 +1,26 @@
+<svg class="prob-svg" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مخزن سد و لوله افقی خروج آب در عمق d" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" font-family="var(--font-sans, sans-serif)" font-size="13"><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="currentColor"/>
+  </marker>
+  <marker id="arr-ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-cyan, #22d3ee)"/>
+  </marker>
+  <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-rose, #f87171)"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="var(--color-cyan, #22d3ee)" stroke-width="1.5" stroke-opacity="0.45"/>
+  </pattern>
+</defs>
+      <rect x="65" y="45" width="145" height="145" fill="var(--color-cyan, #22d3ee)" fill-opacity="0.14" stroke="none"/>
+      <path d="M 65 30 L 65 190 L 210 190 L 210 100 M 210 86 L 210 30" stroke-width="2.4"/>
+      <line x1="65" y1="45" x2="210" y2="45" stroke="var(--color-cyan, #22d3ee)" stroke-width="2"/>
+      <line x1="210" y1="86" x2="242" y2="86" stroke-width="2.2"/>
+      <line x1="210" y1="100" x2="242" y2="100" stroke-width="2.2"/>
+      <path d="M 244 93 Q 290 94 318 148" stroke="var(--color-cyan, #22d3ee)" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#arr-ac)"/>
+      <line x1="42" y1="45" x2="42" y2="190" stroke="var(--text-secondary, currentColor)" stroke-width="1.4" marker-start="url(#arr)" marker-end="url(#arr)"/>
+      <text x="12" y="122" fill="currentColor" stroke="none" font-size="12" font-weight="600">D=15m</text>
+      <line x1="168" y1="45" x2="168" y2="93" stroke="var(--color-amber, #fbbf24)" stroke-width="1.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+      <text x="124" y="74" fill="var(--color-amber, #fbbf24)" stroke="none" font-size="12" font-weight="700">d=5m</text>
+      <text x="276" y="88" fill="var(--color-cyan, #22d3ee)" stroke="none" font-size="12" font-weight="600">v</text>
+    </svg>

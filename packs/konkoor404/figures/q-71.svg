@@ -1,0 +1,26 @@
+<svg class="prob-svg" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="دو کره روی میله به طول b با زاویه تتا نسبت به محور چرخش" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" font-family="var(--font-sans, sans-serif)" font-size="13"><defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="currentColor"/>
+  </marker>
+  <marker id="arr-ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-cyan, #22d3ee)"/>
+  </marker>
+  <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--color-rose, #f87171)"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="var(--color-cyan, #22d3ee)" stroke-width="1.5" stroke-opacity="0.45"/>
+  </pattern>
+</defs>
+      <line x1="150" y1="20" x2="150" y2="202" stroke-width="1.8" stroke-dasharray="5 4"/>
+      <path d="M 134 36 A 18 7 0 1 1 166 36" stroke="var(--color-amber, #fbbf24)" stroke-width="1.8" marker-end="url(#arr)"/>
+      <text x="172" y="38" fill="var(--color-amber, #fbbf24)" stroke="none" font-size="13" font-weight="700">ω</text>
+      <line x1="94" y1="168" x2="206" y2="54" stroke-width="2.6"/>
+      <circle cx="94" cy="168" r="10" fill="var(--color-cyan, #22d3ee)" fill-opacity="0.24" stroke="var(--color-cyan, #22d3ee)" stroke-width="2"/>
+      <circle cx="206" cy="54" r="10" fill="var(--color-cyan, #22d3ee)" fill-opacity="0.24" stroke="var(--color-cyan, #22d3ee)" stroke-width="2"/>
+      <text x="72" y="172" fill="currentColor" stroke="none" font-size="12" font-weight="700">m</text>
+      <text x="220" y="58" fill="currentColor" stroke="none" font-size="12" font-weight="700">m</text>
+      <path d="M 150 86 A 26 26 0 0 1 168 92" stroke-width="1.4"/>
+      <text x="155" y="79" fill="currentColor" stroke="none" font-size="12" font-weight="700">θ</text>
+      <text x="115" y="128" fill="currentColor" stroke="none" font-size="12" font-weight="600">b</text>
+    </svg>
